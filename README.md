@@ -3,7 +3,7 @@
 
 ## Overview
 
-This repository contains our solution for the **OpenADMET Blind Challenge** focused on predicting **PXR induction** — a critical parameter in drug discovery related to drug-drug interactions and toxicity.
+This repository contains our solution for the **OpenADMET Blind Challenge** focused on predicting **PXR induction**.
 
 Our approach leverages **consensus modeling** from five different deep learning architectures, all built and evaluated on the [OCHEM platform](https://ochem.eu). **Only the data provided by the organizers** was used to train all models.
 
